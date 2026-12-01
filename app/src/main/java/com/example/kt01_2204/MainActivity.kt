@@ -67,7 +67,7 @@ class MainActivity : AppCompatActivity() {
             LinearLayoutManager(this)
 
         adapter = DonHangAdapter(danhSach) { ma ->
-            maDangChon = ma
+            chonDon_2204(ma)
         }
 
         rvDon.adapter = adapter
@@ -146,4 +146,56 @@ class MainActivity : AppCompatActivity() {
         // Không xóa edtMaQuay
         // Không thay đổi đơn đang chọn
     }
-}
+    private fun chonDon_2204(ma: String) {
+
+        // Tìm đúng đơn theo mã
+        val don = danhSach.firstOrNull {
+            it.maDon_2204 == ma
+        } ?: return
+
+        // Lưu mã đang chọn
+        maDangChon = don.maDon_2204
+        // Cập nhật TextView
+        txtDangChon.text =
+            "Đang chọn: ${don.maDon_2204} - " +
+                    "${don.tenKhach_2204} - " +
+                    "${don.soLuong_2204} ly"
+
+        // Mở Dialog chi tiết
+        hienDialog_2204(ma)
+    }
+    private fun hienDialog_2204(ma: String) {
+
+        // Đọc dữ liệu hiện tại theo mã
+        val don = danhSach.firstOrNull {
+            it.maDon_2204 == ma
+        } ?: return
+
+        // Tính tiền gốc
+        val tien = QuyTacDon_2204.tienGoc_2204(
+            don.soLuong_2204
+        )
+
+        val tienHienThi =
+            QuyTacDon_2204.dinhDangTien_2204(tien)
+
+        // Nội dung Dialog
+        val noiDung = """
+        Mã đơn: ${don.maDon_2204}
+        Tên khách: ${don.tenKhach_2204}
+        Số ly ban đầu: ${don.soLuong_2204}
+        Tên viết tắt: ${don.tenVietTat_2204}
+        Phân loại: ${don.nhomDon_2204}
+        Tiền gốc: $tienHienThi
+    """.trimIndent()
+
+        // Hiển thị Dialog
+        AlertDialog.Builder(this)
+            .setTitle("Chi tiết đơn hàng")
+            .setMessage(noiDung)
+            .setPositiveButton("Đóng", null)
+            .show()
+    }
+
+
+    }
