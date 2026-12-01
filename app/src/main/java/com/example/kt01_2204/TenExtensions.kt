@@ -12,7 +12,7 @@ fun String.vietTatTen_2204(): String {
     if (ten.isEmpty()) return ""
 
     return ten
-        .split(Regex("(?U)\\s+"))
+        .split(Regex("\\s+"))
         .joinToString("") {
             it.first().uppercaseChar().toString()
         }
