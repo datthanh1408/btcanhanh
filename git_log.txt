@@ -1,0 +1,306 @@
+﻿================================================================================
+                   FDT AGENT - LOCAL GIT COMMIT LOG HISTORY                     
+================================================================================
+ExportedAt: 2026-12-01 01:33:15 UTC
+
+--- CONTRIBUTORS SUMMARY ---
+17	Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+
+--- MACHINE READABLE COMMITS ---
+COMMIT_ROW|b90702ebe714ba23d672690ea99faffcaffb97d6|b90702e|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T08:33:15+07:00|FDT Agent Auto-Commit [08:33:15]: Tự động sao lưu commit trước khi nộp bài
+COMMIT_ROW|0ada9aa16f3a49ae7ee8ebfe80229cbd186cc731|0ada9aa|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T08:17:45+07:00|FDT Agent Autosave [08:17:45]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|221476cf4f940b67ff04f6e63722d2d8a090ffc1|221476c|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T08:14:50+07:00|moc 5 _diglog chi tiet
+COMMIT_ROW|4e1e6f2238fbf9063596cb412eccd7b437e07aca|4e1e6f2|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T08:12:45+07:00|FDT Agent Autosave [08:12:45]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|e3c13fb42cbe04e2e747060f8bcff0d3aee78913|e3c13fb|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T08:10:15+07:00|moc 4 - them don vali
+COMMIT_ROW|61d541793267fa2e91636f5b2487047a9e4498b0|61d5417|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T08:07:43+07:00|FDT Agent Autosave [08:07:43]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|9873dcc14ed3703b0a7a46f49045ed850042d629|9873dcc|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T08:06:59+07:00|moc 3-recyview
+COMMIT_ROW|4e82d04f995bc0e790b3c783878b5e05a88d156f|4e82d04|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T08:04:19+07:00|moc 3-recyview
+COMMIT_ROW|a05589f69c7ba7cff58c32a9863bc018cffa4dde|a05589f|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T08:02:43+07:00|FDT Agent Autosave [08:02:43]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|c71be15adfaafba8e7288faa9a03188775caf500|c71be15|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T07:58:24+07:00|entension helper
+COMMIT_ROW|d64d964558b3318a024fe6a52716610c7fcd37c3|d64d964|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T07:57:41+07:00|FDT Agent Autosave [07:57:41]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|e4945070ab2607584e50dba1d8f7fabd8ce2f6b3|e494507|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T07:54:19+07:00|moc 1 -xml
+COMMIT_ROW|cc47471495f177d7678e01592cbb60f938e7831b|cc47471|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T07:52:40+07:00|FDT Agent Autosave [07:52:40]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|2609c5686d83976c8575a95ca30834c30daa947f|2609c56|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T07:47:39+07:00|FDT Agent Autosave [07:47:39]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|875a258dcc0ef334c30a2916453510e261f1e8bc|875a258|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T07:45:30+07:00|khoi tao
+COMMIT_ROW|58882f52a066329671adf00a111645cbeffa2582|58882f5|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T07:42:38+07:00|FDT Agent Autosave [07:42:38]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|5299357ad42d059fe69d8b6c1f0a744acb35d165|5299357|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|Võ Văn Thành Đạt (2415053122204)|2415053122204@fdt.ute.udn.vn|2026-12-01T07:32:44+07:00|FDT Agent: Initialized local project repository
+
+--- DETAILED COMMIT HISTORY WITH FILE STATS ---
+commit b90702ebe714ba23d672690ea99faffcaffb97d6
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 08:33:15 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 08:33:15 2026 +0700
+
+    FDT Agent Auto-Commit [08:33:15]: Tự động sao lưu commit trước khi nộp bài
+
+ app/src/main/java/com/example/kt01_2204/TenExtensions.kt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 0ada9aa16f3a49ae7ee8ebfe80229cbd186cc731
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 08:17:45 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 08:17:45 2026 +0700
+
+    FDT Agent Autosave [08:17:45]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ .../java/com/example/kt01_2204/MainActivity.kt     | 37 ++++++++++++++++++++--
+ 1 file changed, 35 insertions(+), 2 deletions(-)
+
+commit 221476cf4f940b67ff04f6e63722d2d8a090ffc1
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 08:14:50 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 08:14:50 2026 +0700
+
+    moc 5 _diglog chi tiet
+
+ .../java/com/example/kt01_2204/MainActivity.kt     | 56 +++++++++++++++++++++-
+ 1 file changed, 54 insertions(+), 2 deletions(-)
+
+commit 4e1e6f2238fbf9063596cb412eccd7b437e07aca
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 08:12:45 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 08:12:45 2026 +0700
+
+    FDT Agent Autosave [08:12:45]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ .../java/com/example/kt01_2204/MainActivity.kt     | 158 ++++++++++++++++++++-
+ 1 file changed, 153 insertions(+), 5 deletions(-)
+
+commit e3c13fb42cbe04e2e747060f8bcff0d3aee78913
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 08:10:15 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 08:10:15 2026 +0700
+
+    moc 4 - them don vali
+
+ .../java/com/example/kt01_2204/MainActivity.kt     | 139 ++++++++++++++++++++-
+ 1 file changed, 134 insertions(+), 5 deletions(-)
+
+commit 61d541793267fa2e91636f5b2487047a9e4498b0
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 08:07:43 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 08:07:43 2026 +0700
+
+    FDT Agent Autosave [08:07:43]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/res/layout/item_don.xml | 1 -
+ 1 file changed, 1 deletion(-)
+
+commit 9873dcc14ed3703b0a7a46f49045ed850042d629
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 08:06:59 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 08:06:59 2026 +0700
+
+    moc 3-recyview
+
+ app/src/main/res/layout/item_don.xml | 1 -
+ 1 file changed, 1 deletion(-)
+
+commit 4e82d04f995bc0e790b3c783878b5e05a88d156f
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 08:04:19 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 08:04:19 2026 +0700
+
+    moc 3-recyview
+
+ .../java/com/example/kt01_2204/DonHangAdapter.kt   | 85 ++++++++++++++++++++++
+ 1 file changed, 85 insertions(+)
+
+commit a05589f69c7ba7cff58c32a9863bc018cffa4dde
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 08:02:43 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 08:02:43 2026 +0700
+
+    FDT Agent Autosave [08:02:43]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ .../java/com/example/kt01_2204/DonHangAdapter.kt   | 85 ++++++++++++++++++++++
+ .../java/com/example/kt01_2204/QuyTacDon_2204.kt   |  5 ++
+ 2 files changed, 90 insertions(+)
+
+commit c71be15adfaafba8e7288faa9a03188775caf500
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:58:24 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:58:24 2026 +0700
+
+    entension helper
+
+ app/src/main/java/com/example/kt01_2204/DonHang.kt |  8 ++++++
+ .../java/com/example/kt01_2204/QuyTacDon_2204.kt   | 33 ++++++++++++++++++++++
+ .../java/com/example/kt01_2204/TenExtensions.kt    | 17 +++++++++++
+ 3 files changed, 58 insertions(+)
+
+commit d64d964558b3318a024fe6a52716610c7fcd37c3
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:57:41 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:57:41 2026 +0700
+
+    FDT Agent Autosave [07:57:41]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/java/com/example/kt01_2204/DonHang.kt |  8 ++++
+ .../java/com/example/kt01_2204/QuyTacDon_2204.kt   | 28 ++++++++++++++
+ .../java/com/example/kt01_2204/TenExtensions.kt    | 17 +++++++++
+ app/src/main/res/layout/item_don.xml               | 43 ++++++++++++++++++++--
+ 4 files changed, 93 insertions(+), 3 deletions(-)
+
+commit e4945070ab2607584e50dba1d8f7fabd8ce2f6b3
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:54:19 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:54:19 2026 +0700
+
+    moc 1 -xml
+
+ app/build.gradle.kts                               |  1 +
+ app/src/main/java/com/example/kt01_2204/DonHang.kt |  2 +
+ .../java/com/example/kt01_2204/DonHangAdapter.kt   |  2 +
+ .../java/com/example/kt01_2204/QuyTacDon_2204.kt   |  2 +
+ .../java/com/example/kt01_2204/TenExtensions.kt    |  2 +
+ app/src/main/res/layout/activity_main.xml          | 68 ++++++++++++++++++----
+ app/src/main/res/layout/item_don.xml               | 43 ++++++++++++++
+ 7 files changed, 109 insertions(+), 11 deletions(-)
+
+commit cc47471495f177d7678e01592cbb60f938e7831b
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:52:40 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:52:40 2026 +0700
+
+    FDT Agent Autosave [07:52:40]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/java/com/example/kt01_2204/DonHang.kt |  2 +
+ .../java/com/example/kt01_2204/DonHangAdapter.kt   |  2 +
+ .../java/com/example/kt01_2204/QuyTacDon_2204.kt   |  2 +
+ .../java/com/example/kt01_2204/TenExtensions.kt    |  2 +
+ app/src/main/res/layout/activity_main.xml          | 68 ++++++++++++++++++----
+ app/src/main/res/layout/item_don.xml               |  6 ++
+ 6 files changed, 71 insertions(+), 11 deletions(-)
+
+commit 2609c5686d83976c8575a95ca30834c30daa947f
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:47:39 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:47:39 2026 +0700
+
+    FDT Agent Autosave [07:47:39]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/build.gradle.kts | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 875a258dcc0ef334c30a2916453510e261f1e8bc
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:45:30 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:45:30 2026 +0700
+
+    khoi tao
+
+ app/.gitignore                                     |   1 +
+ app/build.gradle.kts                               |  43 ++++
+ .../example/kt01_2204/ExampleInstrumentedTest.kt   |  24 ++
+ app/src/main/AndroidManifest.xml                   |  26 +++
+ .../java/com/example/kt01_2204/MainActivity.kt     |  20 ++
+ app/src/main/keepRules/rules.keep                  |  12 +
+ .../main/res/drawable/ic_launcher_background.xml   | 170 ++++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ app/src/main/res/layout/activity_main.xml          |  19 ++
+ app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ app/src/main/res/mipmap-hdpi/ic_launcher.webp      | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher.webp      | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher.webp     | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ app/src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ app/src/main/res/values-night/themes.xml           |   7 +
+ app/src/main/res/values/colors.xml                 |   5 +
+ app/src/main/res/values/strings.xml                |   3 +
+ app/src/main/res/values/themes.xml                 |   9 +
+ app/src/main/res/xml/backup_rules.xml              |  13 ++
+ app/src/main/res/xml/data_extraction_rules.xml     |  19 ++
+ .../java/com/example/kt01_2204/ExampleUnitTest.kt  |  17 ++
+ build.gradle.kts                                   |   4 +
+ gradle.properties                                  |  19 ++
+ gradle/gradle-daemon-jvm.properties                |  12 +
+ gradle/libs.versions.toml                          |  24 ++
+ gradle/wrapper/gradle-wrapper.jar                  | Bin 0 -> 45457 bytes
+ gradle/wrapper/gradle-wrapper.properties           |   9 +
+ gradlew                                            | 251 +++++++++++++++++++++
+ gradlew.bat                                        |  94 ++++++++
+ local.properties                                   |  10 +
+ settings.gradle.kts                                |  27 +++
+ 38 files changed, 880 insertions(+)
+
+commit 58882f52a066329671adf00a111645cbeffa2582
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:42:38 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:42:38 2026 +0700
+
+    FDT Agent Autosave [07:42:38]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/.gitignore                                     |   1 +
+ app/build.gradle.kts                               |  43 ++++
+ .../example/kt01_2204/ExampleInstrumentedTest.kt   |  24 ++
+ app/src/main/AndroidManifest.xml                   |  26 +++
+ .../java/com/example/kt01_2204/MainActivity.kt     |  20 ++
+ app/src/main/keepRules/rules.keep                  |  12 +
+ .../main/res/drawable/ic_launcher_background.xml   | 170 ++++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ app/src/main/res/layout/activity_main.xml          |  19 ++
+ app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ app/src/main/res/mipmap-hdpi/ic_launcher.webp      | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher.webp      | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher.webp     | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ app/src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ app/src/main/res/values-night/themes.xml           |   7 +
+ app/src/main/res/values/colors.xml                 |   5 +
+ app/src/main/res/values/strings.xml                |   3 +
+ app/src/main/res/values/themes.xml                 |   9 +
+ app/src/main/res/xml/backup_rules.xml              |  13 ++
+ app/src/main/res/xml/data_extraction_rules.xml     |  19 ++
+ .../java/com/example/kt01_2204/ExampleUnitTest.kt  |  17 ++
+ build.gradle.kts                                   |   4 +
+ gradle.properties                                  |  19 ++
+ gradle/gradle-daemon-jvm.properties                |  12 +
+ gradle/libs.versions.toml                          |  24 ++
+ gradle/wrapper/gradle-wrapper.jar                  | Bin 0 -> 45457 bytes
+ gradle/wrapper/gradle-wrapper.properties           |   9 +
+ gradlew                                            | 251 +++++++++++++++++++++
+ gradlew.bat                                        |  94 ++++++++
+ local.properties                                   |  10 +
+ settings.gradle.kts                                |  27 +++
+ 38 files changed, 880 insertions(+)
+
+commit 5299357ad42d059fe69d8b6c1f0a744acb35d165
+Author:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:32:44 2026 +0700
+Commit:     Võ Văn Thành Đạt (2415053122204) <2415053122204@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:32:44 2026 +0700
+
+    FDT Agent: Initialized local project repository
+
+ .gitignore | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
